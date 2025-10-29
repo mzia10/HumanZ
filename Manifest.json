@@ -1,0 +1,22 @@
+{
+  "name": "HumanZ",
+  "short_name": "HumanZ",
+  "description": "Hack, shoot, and survive against mutated humans. Created By: M.Zia",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00FF00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/4MXMzYs/zombie-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/4MXMzYs/zombie-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
